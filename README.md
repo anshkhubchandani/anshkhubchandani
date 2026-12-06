@@ -1,10 +1,10 @@
-# Hi, I'm Anshul Khubchandani 👋
+# Hi, I'm Anshul Khubchandani
 
 M.Sc. Bioinformatics student at Friedrich Schiller University Jena, working at the intersection of **genomics, machine learning and mass spectrometry**.
 
-- 🧬 **Genomics:** long-read sequencing of clinical *Enterobacter cloacae* complex isolates: species classification, antimicrobial resistance, virulence and prophage analysis (281 isolates vs. 15,080 public genomes)
-- 🧪 **Mass spectrometry:** machine-learning retention time prediction to improve small-molecule identification with SIRIUS / CSI:FingerID
-- 📊 **Data science:** statistics, pattern recognition and data visualization
+- **Genomics:** long-read sequencing of clinical *Enterobacter cloacae* complex isolates: species classification, antimicrobial resistance, virulence and prophage analysis (281 isolates vs. 15,080 public genomes)
+- **Mass spectrometry:** machine-learning retention time prediction to improve small-molecule identification with SIRIUS / CSI:FingerID
+- **Data science:** statistics, pattern recognition and data visualization
 
 **Looking for:** a dry-lab role in data science or computational biology (pharma / biotech).
 
@@ -24,6 +24,6 @@ M.Sc. Bioinformatics student at Friedrich Schiller University Jena, working at t
 - Doijad S, Weigel M, **Khubchandani A**, …, Dutilh BE, Hain T. *Genomic epidemiology of clinical Enterobacter: salmochelin marks a clinically successful lineage.* Manuscript in preparation, 2026.
 
 ### Contact
-📧 [khubchandani.anshul@gmail.com](mailto:khubchandani.anshul@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/anshul-khubchandani/)
+[khubchandani.anshul@gmail.com](mailto:khubchandani.anshul@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anshul-khubchandani/)
 
 Languages: Spanish (native) · German (C1) · English (C1)
